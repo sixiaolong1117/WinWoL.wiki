@@ -2,7 +2,7 @@
 
 ## 网络唤醒 (WoL)
 
-网络唤醒功能基于 Wake on LAN Magic Packet 实现。
+网络唤醒功能基于 Wake on LAN Magic Packet 实现。在设备和网络允许的情况下，也支持WAN网络的唤醒。
 
 ### MAC 地址
 
