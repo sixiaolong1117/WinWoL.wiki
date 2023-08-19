@@ -30,7 +30,7 @@
 
 待唤醒设备的网卡 MAC 地址。
 
-### 接收 Magic Pakcet 的地址
+### 接收 Magic Pakcet 的 IP 地址/域名
 
 可以填写三种类型的地址：
 
